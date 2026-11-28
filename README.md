@@ -53,6 +53,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 |-------|----------------|-------------------|
 | [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
 | [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
+| [Depurar erro](skills/debug-error/SKILL.md) | Traduz a mensagem de erro e ajuda você a encontrar a causa, sem corrigir por você | "Deu erro no meu código, não sei o que significa." |
 | [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
@@ -85,6 +86,18 @@ Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
 - Onde eu travei: [explique o ponto da dificuldade]
 - Meu código ou repositório: [cole o código ou o link, se tiver]
 Me ajuda a destravar sem dar a resposta pronta.
+```
+
+**🐛 Depurar erro**
+
+```
+Deu um erro no meu código.
+- Mensagem de erro completa: [cole o texto, com as linhas ao redor]
+- Trecho de código envolvido: [cole só a parte relevante]
+- O que eu esperava que acontecesse: [descreva com suas palavras]
+- O que eu já tentei: [se tiver]
+
+Me ajuda a entender a causa sem corrigir por mim.
 ```
 
 **💡 Explicar conceito**

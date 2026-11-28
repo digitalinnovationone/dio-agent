@@ -46,6 +46,14 @@ Contexto é tudo o que o agente "sabe" durante a conversa: as instruções dele,
 
 *Analogia:* é a memória de curto prazo da conversa. Quanto melhor o contexto, mais útil o agente.
 
+## Stack trace
+
+É o rastro que o programa deixa quando para com um erro: uma lista de linhas que mostra onde ele estava e por quais funções passou até chegar ali.
+
+*Analogia:* é como o registro dos passos de uma receita no momento em que algo deu errado. A última linha mostra onde você estava, mas a causa pode ter começado antes.
+
+A skill `debug-error` traduz esse rastro para linguagem simples.
+
 ## AGENTS.md
 
 É o arquivo que define o agente. Ele segue um padrão aberto: vários harnesses sabem ler um arquivo `AGENTS.md` e seguir as instruções dele. Por isso o DIO Agent funciona em harnesses diferentes.
